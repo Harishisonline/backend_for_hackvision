@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-01-22T19:28:18.320519",
+  "dataset": "Ransomware Dataset 2024 by Amjad Hussain",
+  "dataset_size": 21752,
+  "features_used": 23,
+  "test_metrics": {
+    "accuracy": 0.9912663755458515,
+    "precision": 0.9850204266908761,
+    "recall": 0.9977011494252873,
+    "f1_score": 0.9913202375513933,
+    "confusion_matrix": {
+      "tn": 2143,
+      "fp": 33,
+      "fn": 5,
+      "tp": 2170
+    }
+  },
+  "training_metrics": {
+    "accuracy": 0.9956899028791448,
+    "precision": 0.9922392147911435,
+    "recall": 0.999195494770716,
+    "f1_score": 0.9957052052911871,
+    "confusion_matrix": {
+      "tn": 8632,
+      "fp": 68,
+      "fn": 7,
+      "tp": 8694
+    }
+  },
+  "test_set_size": 4351,
+  "training_set_size": 17401
+}
